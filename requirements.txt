@@ -1,0 +1,5 @@
+ultralytics>=8.3,<9
+opencv-python
+numpy
+pyyaml
+tqdm
